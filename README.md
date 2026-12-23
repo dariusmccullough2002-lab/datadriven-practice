@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wide_willow_7500), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Feature Flag Engagement Impact](./practice/sql/feature-flag-engagement-impact) | SQL | Hard | 2026-11-07 |
+| [The Opening Crowd](./practice/sql/the-opening-crowd) | SQL | Hard | 2026-11-07 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-11-07 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-11-06 |
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-10-26 |

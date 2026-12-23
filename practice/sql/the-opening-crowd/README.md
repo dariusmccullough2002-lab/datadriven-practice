@@ -1,8 +1,8 @@
-# Feature Flag Engagement Impact
+# The Opening Crowd
 
-*Flags on versus flags off. The engagement gap.*
+*New features only get 30 days*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/feature_flag_engagement_impact)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/the_opening_crowd)
 
 ## How it went
 
