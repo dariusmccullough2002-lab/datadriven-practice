@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/wide_willow_7500), committ
 | [Both Ways](./practice/sql/both-ways) | SQL | Medium | 2026-10-26 |
 | [The Spoils of March](./practice/sql/the-spoils-of-march) | SQL | Easy | 2026-10-26 |
 | [Engagement Gap](./practice/sql/engagement-gap) | SQL | Easy | 2026-10-26 |
-| [Top Users by Recent Spend](./practice/sql/top-users-by-recent-spend) | SQL | Medium | 2026-10-26 |
+| [The Loyalty Test](./practice/sql/the-loyalty-test) | SQL | Medium | 2026-10-26 |
 | [Lines on the Map](./practice/sql/lines-on-the-map) | SQL | Medium | 2026-10-26 |
 | [The New Arrival](./practice/sql/the-new-arrival) | SQL | Hard | 2026-10-26 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-26 |
